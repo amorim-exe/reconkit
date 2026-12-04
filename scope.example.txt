@@ -1,0 +1,11 @@
+# Exemplo de arquivo de escopo (copie do texto do programa, não invente)
+# *.exemplo.com       -> subdomínios de exemplo.com (apex NÃO incluído)
+# exemplo.com         -> só este host exato
+# 203.0.113.0/28      -> IPs/CIDR que o programa listou explicitamente
+# !blog.exemplo.com   -> exclusão (o programa marcou como fora do escopo)
+
+*.exemplo.com
+exemplo.com
+!blog.exemplo.com
+!*.legado.exemplo.com
+203.0.113.0/28
