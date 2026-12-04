@@ -142,6 +142,10 @@ Saída ilustrativa, com domínios fictícios:
 
 Use **somente** em ativos que você tem autorização explícita para testar, como programas de bug bounty, pentests contratados ou ambientes de laboratório que você controla. O autor não se responsabiliza por uso fora do escopo autorizado.
 
+## Licença
+
+Distribuído sob a licença MIT. Veja o arquivo [LICENSE](LICENSE).
+
 ## Limitações
 
 - Sem suporte a IPv6 no scan de portas.
